@@ -6,6 +6,13 @@ However, due to some struggles with networking in Unity. our group had to re-do 
 It was also very hard to divide the code evenly between six people, and still maintain a proper 
 It should also be noted that everyone did work, that in the end could not used in the final implementation (This can be found on Github). 
 
+The group also had multible problems with github: 
+- Sometimes there github refused to syncronise 
+- People had problems with committing which resulted in members losing code 
+- This resulted in the group using a great deal of time trying to work these problems out
+Finally the group decided to ditch github, and work together, with each member contributing to the code with methods. 
+This is also the reason while the last pushes were made the way they were - Due to problems with Github. 
+
 This was how the implementation was done:
 
 Tilde Jensen:
